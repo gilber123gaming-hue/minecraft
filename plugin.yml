@@ -1,0 +1,187 @@
+name: TurboSMP
+version: 1.0.0
+main: com.economy.plugin.EconomyPlugin
+api-version: 1.21
+author: TurboSMP
+description: TurboSMP server plugin (economy, sus/anticheat, and more)
+
+commands:
+  balance:
+    description: Check balance
+    usage: /balance [player]
+    aliases: [bal, money]
+  sell:
+    description: Open sell GUI
+    usage: /sell
+  worth:
+    description: Browse item prices
+    usage: /worth
+  shop:
+    description: Open server shop
+    usage: /shop
+  pay:
+    description: Pay a player
+    usage: /pay <player> <amount>
+  ah:
+    description: Open auction house
+    usage: /ah [sell <price>]
+  bounty:
+    description: Place or claim a bounty
+    usage: /bounty <player|claim>
+  wipe:
+    description: Wipe a player's data
+    usage: /wipe <player>
+  textadd:
+    description: Add a line of floating sky text
+    usage: /textadd <line>
+  textremove:
+    description: Remove a line of floating sky text
+    usage: /textremove <line>
+  wager:
+    description: Wager another player
+    usage: /wager <player> <amount>
+  wageraccept:
+    description: Accept an incoming wager request
+    usage: /wageraccept
+  wagerdeny:
+    description: Deny an incoming wager request
+    usage: /wagerdeny
+  crate:
+    description: Manage crates
+    usage: /crate <give|key> [player] [type]
+  keygive:
+    description: Give crate key(s) to a player (owner/co-owner only)
+    usage: /keygive <player> <type> [amount]
+  keyall:
+    description: Give crate key(s) to all online players (owner/co-owner only)
+    usage: /keyall <type> [amount]
+  settings:
+    description: Open your settings menu
+    usage: /settings
+  media:
+    description: View media rank info
+    usage: /media
+  turbo_plus:
+    description: View turbo+ rank info
+    usage: /turbo_plus
+  spawnedit:
+    description: Edit the spawn area
+    usage: /spawnedit
+  spawnscan:
+    description: Scan the spawn area for issues
+    usage: /spawnscan
+  take:
+    description: Take money from a player
+    usage: /take <player> <amount>
+  echest:
+    description: Open your ender chest
+    usage: /echest [player]
+  inventory:
+    description: View a player's inventory
+    usage: /inventory <player>
+  shardshop:
+    description: Buy spawners with shards
+    usage: /shardshop
+  shardgive:
+    description: Give shards (owner only, for testing)
+    usage: /shardgive [amount] [player]
+  shardtake:
+    description: Take shards (owner only, for testing)
+    usage: /shardtake [amount] [player]
+  spawn:
+    description: Teleport to spawn
+    usage: /spawn
+  rtp:
+    description: Random teleport
+    usage: /rtp
+  home:
+    description: Teleport to a home
+    usage: /home [name]
+  sethome:
+    description: Set a home
+    usage: /sethome [name]
+  delhome:
+    description: Delete a home
+    usage: /delhome [name]
+  homes:
+    description: View your homes
+    usage: /homes
+  tpa:
+    description: Request to teleport to a player
+    usage: /tpa <player>
+  tpahere:
+    description: Request a player to teleport to you
+    usage: /tpahere <player>
+  tpaccept:
+    description: Accept a TPA request
+    usage: /tpaccept
+  tpdeny:
+    description: Deny a TPA request
+    usage: /tpdeny
+  baltop:
+    description: View top balances
+    usage: /baltop
+  leaderboard:
+    description: View all leaderboards
+    usage: /leaderboard
+  leaderboardpaste:
+    description: Paste floating leaderboard text in world
+    usage: /leaderboardpaste <category|remove>
+  afk:
+    description: Go AFK and earn shards
+    usage: /afk
+  afk-end:
+    description: Stop being AFK
+    usage: /afk-end
+  stats:
+    description: View player stats
+    usage: /stats [player]
+  rank-give:
+    description: Give a player a rank
+    usage: /rank-give <player> <rank> [duration]
+  rank-remove:
+    description: Remove a player's rank
+    usage: /rank-remove <player>
+  ban:
+    description: Ban a player
+    usage: /ban <player> <duration> [reason]
+  unban:
+    description: Unban a player
+    usage: /unban <player>
+  banlist:
+    description: List active bans
+    usage: /banlist
+  checkban:
+    description: Check a player's ban status
+    usage: /checkban <player>
+  banpreset:
+    description: Ban with preset reason and automatic duration
+    usage: /banpreset <player> <reason>
+  sus:
+    description: Flag a player as suspicious
+    usage: /sus <player> [reason]
+  gms:
+    description: Set gamemode to survival
+    usage: /gms [player]
+  gmc:
+    description: Set gamemode to creative
+    usage: /gmc [player]
+  gmsp:
+    description: Set gamemode to spectator
+    usage: /gmsp [player]
+  gma:
+    description: Set gamemode to adventure
+    usage: /gma [player]
+  gmsi:
+    description: Set gamemode to survival (alias)
+    usage: /gmsi [player]
+  spawnstash:
+    description: Spawn fake bases and xray bait
+    usage: /spawnstash <spawnerbox|stash|farm|xray>
+permissions:
+  economy.admin:
+    description: Access to admin commands
+    default: op
+  economy.staff:
+    description: Staff-only commands
+    default: false
